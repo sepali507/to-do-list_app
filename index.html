@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="./style.css" />
+  <script src="./script.js" defer></script>
+  <title>To-Do App</title>
+</head>
+<body>
+  <section class="todo">
+    <h2>To-Do List</h2>
+
+    <!-- Input area -->
+    <div class="input">
+      <input
+        type="text"
+        class="input-field"
+        id="todoInput"
+        placeholder="Add a new todo"
+      />
+      <select id="taskCategory" class="category-select">
+        <option value="General">General</option>
+        <option value="Work">Work</option>
+        <option value="Personal">Personal</option>
+        <option value="Urgent">Urgent</option>
+      </select>
+      <button class="btn">Add</button>
+    </div>
+
+    <!-- Task List -->
+    <ul class="scroll" id="todoList"></ul>
+
+    <!-- Stats -->
+    <div class="stats">
+      <p>Total: <span id="totalTasks">0</span></p>
+      <p>Completed: <span id="completedTasks">0</span></p>
+      <p>Active: <span id="activeTasks">0</span></p>
+    </div>
+
+    <!-- Delete All button -->
+    <div class="counter-container">
+      <button id="deleteButton" class="delete-all">Delete All</button>
+    </div>
+
+    <!-- Settings -->
+    <div class="settings">
+      <h3>Settings</h3>
+      <button id="themeToggle">Toggle Theme</button>
+    </div>
+  </section>
+
+  <footer>
+  <div class="footer">
+    <p class="made-by">Crafted with ❤️ by</p>
+    <p class="author">Sepali Rathnayaka</p>
+  </div>
+</footer>
+</body>
+</html>
