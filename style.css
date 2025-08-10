@@ -184,11 +184,11 @@ body.dark-mode .delete-all {
   background: #ff4444;
 }
 body.dark-mode .stats {
-  color: #ffffff; /* White text for stats */
+  color: #ffffff; 
 }
 
 body.dark-mode .stats span {
   font-weight: bold;
-  color: #00d8a7; /* Highlighted numbers in green */
+  color: #00d8a7; 
 }
 
